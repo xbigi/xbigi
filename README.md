@@ -1,70 +1,45 @@
+<h3>xbigi</h3>
 
-
-<p align="left">
-  Interested in software development, Linux, networking, self-hosting and creating tools I personally find useful.
+<p>
+I'm into Linux, networking and self-hosting.<br>
+Most of what's here started as something I wanted for myself.
 </p>
 
----
-
-<div align="center">
-  <img
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=xbigi&show_icons=true&theme=dracula&hide_border=true"
-    height="150"
-    alt="GitHub stats"
-  />
-
-  <img
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=xbigi&layout=compact&theme=dracula&hide_border=true"
-    height="150"
-    alt="Top languages"
-  />
-</div>
-
----
-
-
-<h3 align="left">Tech I use</h3>
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="C#" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="Linux" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="30" alt="Raspberry Pi" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="Docker" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" />
-</div>
-
-<h3 align="left">Currently working on</h3>
-
-<ul>
-  <li>Small self-hosted tools</li>
-  <li>Raspberry Pi projects</li>
-  <li>Linux utilities and automation scripts</li>
-</ul>
-
-<h3 align="left">Website</h3>
-
-<p align="left">
-  <a href="https://xbigi.com" target="_blank">xbigi.com</a>
+<p>
+  <a href="https://xbigi.com"><img src="https://img.shields.io/badge/website-xbigi.com-2f81f7?style=flat-square" alt="Website: xbigi.com"></a>
+  <a href="https://discord.com/users/474122955031314442"><img src="https://img.shields.io/badge/discord-xbigi-5865f2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Discord profile"></a>
 </p>
 
-<h3 align="left">Contact</h3>
+<p>
+  <sub><b>CODE</b></sub><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="32" alt="C#" title="C#">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="32" alt="HTML" title="HTML">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="32" alt="CSS" title="CSS">
+</p>
+<p>
+  <sub><b>SYSTEMS &amp; RUNTIME</b></sub><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="32" alt="Linux" title="Linux">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="32" alt="Raspberry Pi" title="Raspberry Pi">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="32" alt="Docker" title="Docker">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="32" alt="Node.js" title="Node.js">
+</p>
 
-<div align="left">
-  <a href="https://discord.gg/Sr6HmKkm" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Discord" />
-  </a>
-</div>
+**Lately:** small self-hosted tools, Raspberry Pi projects, Linux utilities and automation scripts.
 
-<br clear="both">
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xbigi/xbigi/output/stats-dark.svg">
+    <img src="https://raw.githubusercontent.com/xbigi/xbigi/output/stats.svg" width="400" alt="GitHub stats: stars, commits, pull requests, issues">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xbigi/xbigi/output/languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/xbigi/xbigi/output/languages.svg" width="400" alt="Top languages by repository">
+  </picture>
+</p>
 
-<img src="https://raw.githubusercontent.com/xbigi/xbigi/output/snake.svg" alt="Snake animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xbigi/xbigi/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/xbigi/xbigi/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
+</picture>
