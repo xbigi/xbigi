@@ -1,26 +1,69 @@
-name: Generate Snake
+name: Generate profile assets
 
 on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
+  # No recursion: the job only pushes to `output`, and GITHUB_TOKEN pushes don't start workflows.
+  push:
+    branches: [main]
+    paths: [.github/workflows/snake.yml]
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
   generate:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
 
     steps:
       - name: Generate snake.svg
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: xbigi
-          outputs: dist/snake.svg
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
 
-      - name: Push snake.svg to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+      - name: Generate stats cards
+        uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1 # v0.13.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: xbigi
+          AUTO_PUSH: false
+
+      - name: Collect cards and raise dark text contrast
+        run: |
+          sudo chown -R "$USER" dist
+          src=profile-summary-card-output
+          cp $src/github/*-stats.svg dist/stats.svg
+          cp $src/github/*-repos-per-language.svg dist/languages.svg
+          cp $src/github_dark/*-stats.svg dist/stats-dark.svg
+          cp $src/github_dark/*-repos-per-language.svg dist/languages-dark.svg
+          sed -i 's/#0366d6/#58a6ff/g; s/#77909c/#c9d1d9/g' dist/stats-dark.svg dist/languages-dark.svg
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: assets
+          path: dist
+          if-no-files-found: error
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: assets
+          path: dist
+
+      - name: Push assets to output branch
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
         with:
           target_branch: output
           build_dir: dist
